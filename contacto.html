@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contacto mi empresa</title>
+    <link rel="stylesheet" href="css/estilo_home.css">
+</head>
+<body>
+    <header>
+        <h1>Empresa technoData</h1>
+        <p>somos una empresa centrada para dar soluciones integrales</p>
+        <nav>
+            <ul>
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="contacto.html">Contactenos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <section id="contacto">
+            <h2>Contactenos</h2>
+            <form id="contactoFormulario" novalidate>
+                <div class="formulario">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                    <span class="error-mensaje" id="error-nombre"></span>
+                </div>
+                <!--Aquí decidimos solo tener tres opciones de servicio-->
+                <div class="ServicioInteres">
+                    <label for="servicio">Servicio de ineterés</label>
+                    <select id="servicio" name="servicio" required>
+                        <option value="">seleccione un servicio</option>
+                        <option value="asesoria digital">asesoria digital</option>
+                        <option value="soluciones">soluciones</option>
+                        <option value="evaluacion de ecosistemas">evaluacio de ecosistemas</option>
+                    </select>
+                    <span class="error-mensaje" id="error de servicio"></span>
+                </div>
+                <div class="ServicioInteres">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="8" required></textarea>
+                    <span class="error-mensaje" id="errorMensaje"></span>
+                </div>
+                <button type="submit">Enviar mensaje</button>
+            </form>
+            <hr>
+            <!--esta información la sacamos de la evaluación-->
+            <div class="información_contacto">
+                <h3>Información de contacto</h3>
+                <p>Dirección</p>
+                <p>Av. Providencia 1234, Oficina 601 Providencia, Santiago
+                    Chile
+                </p>
+                <p>Contacto telefónico:</p>
+                <p>+56 2 1234 5678</p>
+                <p>Correo electronico:</p>
+                <p>info@coningenio.cl</p>
+                <p>Dominio de la pagina web:</p>
+                <p>www.coningenio.cl</p>
+            </div>
+        </section>
+    </main>
+    <hr>
+    <button id="Modonoche">Modo Noche</button>
+    <footer>
+        <p> &copy; 2026 Desarrollado por Keyla Grandez y Luisa Ramirez </p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
